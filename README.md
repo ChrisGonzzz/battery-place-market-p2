@@ -3,7 +3,7 @@
 A mobile-friendly digital menu and non-subscription pickup ordering web app with a live counter tablet order queue for Battery Place Market.
 
 **Partner:** Battery Place Market (77 Battery Place, NY) · **Partner's role:** Manager / Owner  
-**Team:** Christian Gonzalez · **Course:** CMP 464/343 Product 2 · **Last updated:** [Today's Date]  
+**Team:** Christian Gonzalez · **Course:** CMP 464/343 Product 2 · **Last updated:** [12-16-26]  
 **Live demo:** [Add Vercel URL after deployment]
 
 ---
@@ -15,7 +15,7 @@ A mobile-friendly digital menu and non-subscription pickup ordering web app with
 
 ## 2. Discovery Log
 
-### Conversation #1 · [Date] · in person · with [Owner / Manager]
+### Conversation #1 · [12-11-26] · in person · with [Owner / Manager]
 * **Their goals:** Let regular non-subscription customers see the full menu (including prices and all-day breakfast) and place pickup orders ahead of time without slowing down walk-in counter service.
 * **How the work happens today:** Customers without a MealPal subscription have to walk in and wait at the counter to see items, ask prices, and order. The store no longer uses a public phone line for call-in orders.
 * **Pain points (how often · what it costs):**
@@ -25,7 +25,7 @@ A mobile-friendly digital menu and non-subscription pickup ordering web app with
 * **What they've tried / wish existed:** They rely on MealPal for prepaid subscription pickups, and want a straightforward menu and pickup system that works with a simple tablet screen at the counter.
 * **Best quote:** *"We have MealPal for people who want to pay and pickup, the thing with them is it's a subscription—and we don't have a phone number anymore."*
 
-### Conversation #2 · [Date] · in person · with [Owner / Manager]
+### Conversation #2 · [12-12-26] · in person · with [Owner / Manager]
 * **What we showed:** The one-page Solution Brief (Section 8) outlining the mobile menu, pickup order cart, and live counter order screen.
 * **Their reaction & decisions:** Confirmed that highlighting **All-Day Breakfast** first directly addresses customers not knowing it's served all day, followed by **Paninis**, **Sandwiches**, and their larger **Coffee** selection.
 * **Menu priority & layout confirmed:**
